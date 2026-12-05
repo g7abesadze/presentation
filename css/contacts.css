@@ -1,0 +1,55 @@
+/* ---------- contact form, info & map ---------- */
+.form-wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; align-items: start; }
+form {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 40px;
+}
+label { display: block; margin: 16px 0 6px; font-weight: 600; font-size: 0.9rem; }
+input, select, textarea {
+    width: 100%;
+    padding: 13px 14px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+input:hover, select:hover, textarea:hover {
+    border-color: var(--muted);
+ }
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(232, 98, 61, 0.2);
+}
+input:user-invalid, textarea:user-invalid {
+    border-color: #ff5a5a;
+}
+input:user-valid, textarea:user-valid { border-color: #4caf7d; }
+textarea { min-height: 130px; resize: vertical; }
+form .btn { width: 100%; margin-top: 10px; }
+
+.info-list li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.info-list i { color: var(--accent); width: 22px; margin-top: 6px; }
+.map {
+    height: 220px;
+    margin-top: 26px;
+    border-radius: var(--radius);
+    border: 1px dashed var(--muted);
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    background: var(--surface-2);
+}
+
+@media (max-width: 900px) {
+    .form-wrap { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 560px) {
+    form { padding: 24px; }
+}

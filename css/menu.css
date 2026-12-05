@@ -1,0 +1,7 @@
+/* Menu layout uses universal .grid, .card, .price, .tag, and .banner from style.css.
+   Page-specific menu styles can be added here. */
+.menu-page .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

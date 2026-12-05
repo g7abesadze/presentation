@@ -1,0 +1,11 @@
+/* ---------- offer icon cards ---------- */
+.icon-card { padding: 38px 28px; text-align: center; }
+.icon-card i {
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 18px;
+    transition: transform 0.4s;
+}
+.icon-card:hover i { transform: rotate(-12deg) scale(1.2); }
+.icon-card p { margin-bottom: 8px; }
+.icon-card strong { color: var(--accent); font-size: 1.3rem; }
