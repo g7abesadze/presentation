@@ -4,34 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>contact us | Yoza Kura</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
     <nav>
-        <a href="index.html" class="logo"><i class="fa-solid fa-torii-gate"></i>YOZA KURA</a>
+        <a href="index.html" class="logo"><i>⛩️</i>YOZA KURA</a>
         <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="burger" tabindex="0" aria-label="მენიუ"><i class="fa-solid fa-bars"></i></label>
+        <label for="menu-toggle" class="burger" tabindex="0" aria-label="მენიუ"><i>☰</i></label>
         <ul class="links"><li><a href="index.html">home</a></li><li><a href="about.html">about us</a></li><li><a href="menu.html">menu</a></li><li><a href="offers.html">offers</a></li><li><a href="gallery.html">gallery</a></li><li><a href="reservation.html">reservation</a></li><li><a href="contact.html" class="active">contact us</a></li></ul>
         <a href="reservation.html" class="btn nav-cta">reserve a table</a>
+        <a href="login.html" class="account" aria-label="log in / sign up"><i>👤</i></a>
     </nav>
 
     <header class="page-hero">
         <div class="container">
             <h1>contact us</h1>
             <p>questions, feedback, or special events.</p>
-            <div class="rule"><i class="fa-solid fa-torii-gate"></i></div>
+            <div class="rule"><i>⛩️</i></div>
         </div>
     </header>
     <section>
         <div class="container form-wrap">
             <form action="#" method="post">
+                <span class="eyebrow">მოგვწერეთ</span>
                 <h2>send us a message</h2>
-                <label for="cname">your name</label>
-                <input type="text" id="cname" name="cname" minlength="3" required>
-                <label for="cemail">email</label>
-                <input type="email" id="cemail" name="cemail" required>
+                <p class="form-lead">ვპასუხობთ ერთი სამუშაო დღის განმავლობაში.</p>
+                <div class="row">
+                    <div>
+                        <label for="cname">your name</label>
+                        <input type="text" id="cname" name="cname" minlength="3" required>
+                    </div>
+                    <div>
+                        <label for="cemail">email</label>
+                        <input type="email" id="cemail" name="cemail" required>
+                    </div>
+                </div>
                 <label for="subject">თემა</label>
                 <select id="subject" name="subject" required>
                     <option value="">აირჩიეთ თემა</option>
@@ -44,14 +52,15 @@
                 <button class="btn" type="submit">შეტყობინების გაგზავნა</button>
             </form>
             <aside>
+                <span class="eyebrow">ესტუმრეთ</span>
                 <h2>ჩვენ აქ ვართ</h2>
                 <ul class="info-list">
-                    <li><i class="fa-solid fa-location-dot"></i><span>საკურას ქუჩა 12, ბათუმი</span></li>
-                    <li><i class="fa-solid fa-phone"></i><span>+995 555 000 111</span></li>
-                    <li><i class="fa-solid fa-envelope"></i><span>hello@yozakura.example</span></li>
-                    <li><i class="fa-solid fa-clock"></i><span>ყოველდღე 12:00 - 23:00</span></li>
+                    <li><i>📍</i><div><small>მისამართი</small><span>საკურას ქუჩა 12, ბათუმი</span></div></li>
+                    <li><i>📞</i><div><small>ტელეფონი</small><span>+995 555 000 111</span></div></li>
+                    <li><i>✉️</i><div><small>ელფოსტა</small><span>hello@yozakura.example</span></div></li>
+                    <li><i>🕒</i><div><small>სამუშაო საათები</small><span>ყოველდღე 12:00 - 23:00</span></div></li>
                 </ul>
-                <div class="map"><span><i class="fa-solid fa-map"></i> რუკის ადგილი</span></div>
+                <div class="map"><span class="pin"><i>📍</i></span><span class="map-label">Yoza Kura · საკურას ქუჩა 12</span></div>
             </aside>
         </div>
     </section>
@@ -62,9 +71,9 @@
                     <h3>Yoza Kura</h3>
                     <p>თანამედროვე იაპონური სამზარეულო ტრადიციისადმი პატივისცემით.</p>
                     <div class="social">
-                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" aria-label="Instagram"><i>IG</i></a>
+                        <a href="#" aria-label="Facebook"><i>FB</i></a>
+                        <a href="#" aria-label="TikTok"><i>TT</i></a>
                     </div>
                 </div>
                 <div>
@@ -88,7 +97,7 @@
                 <div>
                     <h3>მიიღეთ ჩვენი სიახლეები</h3>
                     <p>ახალი კერძები და სეზონური შეთავაზებები, თვეში ერთხელ.</p>
-                    <form class="news" style="padding:0;border:0;background:none">
+                    <form class="news plain">
                         <input type="email" placeholder="თქვენი ელფოსტა" aria-label="ელფოსტა" required>
                         <button class="btn" type="submit">გამოწერა</button>
                     </form>
